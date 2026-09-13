@@ -1,7 +1,7 @@
 function searchReg(input) {
     var sbTLD = input.split('.').pop();
     var pCount = input.replace(/[^.]/g, "").length;
-    var regURL = "https://porkbun.com/checkout/search?q=";
+    var regURL = "https://namebase.io/search?q=";
 
     if (input == "") {
         alert("Nothing entered in the search bar.");
