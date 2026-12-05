@@ -45,9 +45,9 @@ function searchReg(input) {
   banner.id = "hns-notfound-banner";
   banner.innerHTML = `
     <div class="hns-banner-inner">
-      <strong>No DNS records found</strong> for 
-      <code class="hns-name">${escapeHtml(name)}</code>.
-      This Handshake name has no A, CNAME, or other records yet.
+      <strong>Could not resolve</strong> 
+      <code class="hns-name">${escapeHtml(name)}</code>, name not found. 
+      Reasons: No DNS records, incorrect DNS/host setup, or does not exist.
       <button type="button" class="btn-close btn-close-white" aria-label="Close" onclick="this.closest('#hns-notfound-banner').remove()"></button>
     </div>
   `;
